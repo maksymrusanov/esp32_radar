@@ -41,6 +41,8 @@ Echo ── 1 kΩ ──┬── GPIO 27
               GND
 ```
 
+> **Note:** the build in the photo has ECHO connected directly to GPIO 27 without the divider. It works, but it can damage the pin over time. Do this at your own risk.
+
 All modules must share a common ground.
 
 ## Build and flash
