@@ -2,6 +2,10 @@
 
 An ultrasonic radar built on an ESP32. A servo sweeps an HC-SR04 sensor from 0° to 180°. Detected objects are drawn on an OLED screen as a radar sweep and also sent over Serial.
 
+<p align="center">
+  <img src="images/photo_2026-12-09_00-27-46.jpg" alt="ESP32 sonar radar" width="400">
+</p>
+
 ## Hardware
 
 - ESP32 DevKit (`esp32dev`)
